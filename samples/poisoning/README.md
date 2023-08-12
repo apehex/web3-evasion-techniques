@@ -1,3 +1,3 @@
 # Poisoning Techniques
 
-Inject malicious payloads into pre-existing and legitimate sources.
+Poisoning techniques hijack legitimate contracts to take advantage of their authority and appear trustworthy.
