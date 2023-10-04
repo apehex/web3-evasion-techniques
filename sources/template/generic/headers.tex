@@ -20,14 +20,17 @@
 % }
 
 % Add href in the footer
+% \fancyfoot[C]{%
+%     \href{https://forta.org/}{Forta}%
+%     \hspace*{4mm}%
+%     \raisebox{1.5mm}{%
+%         \begin{tikzpicture}[baseline=(current bounding box.center)]
+%             \drawfortalogo{0}{0}{3mm}{28}{8}{36}{very thick, draw=white};
+%         \end{tikzpicture}%
+%     }
+% }
 \fancyfoot[C]{%
-    \href{https://forta.org/}{Forta}%
-    \hspace*{4mm}%
-    \raisebox{1.5mm}{%
-	    \begin{tikzpicture}[baseline=(current bounding box.center)]
-	        \drawfortalogo{0}{0}{3mm}{28}{8}{36}{very thick, draw=white};
-	    \end{tikzpicture}%
-    }
+    \href{https://forta.org/}{\includegraphics[height=8mm]{logo.jpeg}} % Adjust the width as needed
 }
 
 
